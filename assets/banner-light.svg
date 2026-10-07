@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">EVOCATIVE</title>
+  <desc id="description">Stay curious. Make things. A minimal monochrome banner.</desc>
+  <rect width="1200" height="280" fill="#f7f7f5"/>
+  <path d="M64 53H1136" stroke="#d9d9d7" stroke-width="1"/>
+  <path d="M64 53H102" stroke="#242424" stroke-width="2"/>
+  <text x="62" y="154" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="400" letter-spacing="5">EVOCATIVE</text>
+  <text x="66" y="213" fill="#707070" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" letter-spacing="0.4">Stay curious. Make things.</text>
+  <path d="M1114 199H1136M1125 188V210" stroke="#929292" stroke-width="1.25"/>
+</svg>
