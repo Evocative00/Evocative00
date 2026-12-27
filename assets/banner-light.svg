@@ -1,10 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
-  <title id="title">EVOCATIVE</title>
-  <desc id="description">Stay curious. Make things. A minimal monochrome banner.</desc>
-  <rect width="1200" height="280" fill="#f7f7f5"/>
-  <path d="M64 53H1136" stroke="#d9d9d7" stroke-width="1"/>
-  <path d="M64 53H102" stroke="#242424" stroke-width="2"/>
-  <text x="62" y="154" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="400" letter-spacing="5">EVOCATIVE</text>
-  <text x="66" y="213" fill="#707070" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" letter-spacing="0.4">Stay curious. Make things.</text>
-  <path d="M1114 199H1136M1125 188V210" stroke="#929292" stroke-width="1.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-labelledby="title desc">
+  <title id="title">Sang Jun KOH · Web &amp; Computer Vision</title>
+  <desc id="desc">A little white stoat on a train passing a campus in the morning.</desc>
+  <defs>
+    <clipPath id="scene"><rect width="1200" height="192" rx="18"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cbeaf8"/><stop offset="1" stop-color="#fff0d2"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset=".307" stop-color="#e6f4fb"/><stop offset=".505" stop-color="#e6f4fb" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#fffdf1"/><stop offset="1" stop-color="#d7e6e5"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#scene)">
+    <path fill="url(#sky)" d="M0 0H1200V192H0Z"/>
+    <circle cx="765" cy="58" r="50" fill="#fff7d8" opacity=".16"/>
+    <circle cx="765" cy="58" r="35" fill="#ffcc69"/>
+    
+    <g fill="#ffffff" opacity=".8">
+      <path d="M425 65h33a13 13 0 0 1 19-10 24 24 0 0 1 45 2q16-7 24 6h28a3 3 0 0 1 0 6H425a2 2 0 0 1 0-4"/>
+      <path d="M779 77h27a12 12 0 0 1 18-8 19 19 0 0 1 37 4q15-6 20 4h48v5H779Z"/>
+      <rect x="677" y="53" width="54" height="4" rx="2"/><rect x="662" y="61" width="26" height="3" rx="1.5"/>
+    </g>
+    <path fill="#aacddb" d="M340 178 483 85Q494 78 504 86L533 101 567 79 607 112 679 86Q688 83 701 90L746 107 876 37Q895 30 925 56L1050 166V192H340Z"/>
+    <path fill="#85bdba" d="M330 183 511 112Q522 107 535 109L596 128 647 116 726 132 804 95Q816 89 831 94L864 107 927 75 1034 180V192H330Z"/>
+    <g fill="#d99c76">
+      <path d="M510 115H716V182H510Z"/><path fill="#a45645" d="M503 117V111L521 101H699L723 111V117Z"/>
+      <g fill="#79564c"><path d="M527 146v-23h15v23m-15 26v-17h15v17"/><path d="M559 146v-23h15v23m-15 26v-17h15v17"/><path d="M590 146v-23h15v23m-15 26v-17h15v17"/><path d="M623 146v-23h15v23m-15 26v-17h15v17"/><path d="M656 146v-23h15v23m-15 26v-17h15v17"/><path d="M687 146v-23h15v23m-15 26v-17h15v17"/></g>
+      <path d="M586 178V74H634V178Z"/><path fill="#a55d45" d="M586 77H595V177H586Z"/>
+      <path fill="#224661" d="M579 78V74L606 43H614L641 74V78Z"/>
+      <path stroke="#224661" stroke-width="3" d="M610 44V27"/>
+      <path fill="#f4aa49" d="M611 26l21 6-21 6Z"/>
+      <circle cx="610" cy="98" r="14" fill="#fff5cf" stroke="#224661" stroke-width="2.5"/>
+      <path d="M610 89V98L617 101" fill="none" stroke="#224661" stroke-width="2.7" stroke-linecap="round"/>
+      <path fill="#224661" d="M599 173V138a11 11 0 1 1 22 0v35Z"/>
+      <path d="M582 117H638M580 78H640" stroke="#f8e8c6" stroke-width="4"/>
+    </g>
+    <path fill="#5fa39c" d="M344 151Q404 119 460 148T599 166Q746 136 795 137L923 145V192H344Z"/>
+    <g fill="#347879"><path transform="translate(368 193) scale(0.45)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(388 181) scale(0.78)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(408 169) scale(1.12)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(428 182) scale(0.73)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(448 170) scale(1.06)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(468 183) scale(0.67)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(488 171) scale(1.01)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(508 184) scale(0.62)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(528 172) scale(0.95)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(548 185) scale(0.56)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(568 173) scale(0.89)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(588 186) scale(0.51)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(608 174) scale(0.84)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(628 187) scale(0.45)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(648 175) scale(0.78)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(668 188) scale(1.12)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(688 176) scale(0.73)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(708 189) scale(1.06)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(728 177) scale(0.67)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(748 190) scale(1.01)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(768 178) scale(0.62)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(788 191) scale(0.95)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(808 179) scale(0.56)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(828 192) scale(0.89)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(848 180) scale(0.51)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(868 193) scale(0.84)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(888 181) scale(0.45)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(908 169) scale(0.78)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/><path transform="translate(928 182) scale(1.12)" d="M-21 5 -9 -16 -15 -16 -6 -33 -10 -33 0 -55 11 -33 7 -33 17 -16 11 -16 22 5Z"/></g>
+    <path stroke="#41626a" stroke-width="6" d="M468 180H1200m-700 10h700"/>
+    <path stroke="#56838b" stroke-width="4" fill="none" d="M672 178v-32h270m-237 0v32m36 0v-32m36 0v32m36 0v-32m36 0v32"/>
+    <path fill="url(#fade)" d="M0 0H1200V192H0Z"/>
+    <!-- The train -->
+    <g stroke="#224661" stroke-width="3" stroke-linejoin="round">
+      <path fill="#1e5d84" d="M949 174h276v-46H910v29Z"/>
+      <circle cx="944" cy="161" r="18" fill="#224661"/><circle cx="944" cy="161" r="7" fill="#748b9b"/>
+      <circle cx="1158" cy="161" r="18" fill="#224661"/><circle cx="1158" cy="161" r="7" fill="#748b9b"/>
+      <path fill="#7992a0" d="M965 40 972 21H1094L1102 40ZM1140 40V23H1198L1207 40Z"/>
+      <path fill="url(#paint)" d="M1220 31H936q-39 0-56 32l-24 49q-7 14-6 29 0 19 25 19h345Z"/>
+      <path fill="#254766" d="M882 65q7-13 23-13h31l-24 57h-51Z"/>
+      <path stroke="#9bbfc7" stroke-width="3" opacity=".6" d="M898 61h23"/>
+      <rect x="951" y="46" width="51" height="113" rx="6" fill="none" stroke="#748e99" stroke-width="2"/>
+      <rect x="960" y="55" width="33" height="53" rx="5" fill="#254766"/>
+      <rect x="1021" y="52" width="128" height="65" rx="10" fill="#254766"/>
+      <rect x="1170" y="52" width="97" height="65" rx="10" fill="#254766"/>
+    </g>
+    <path fill="#6999b1" opacity=".38" d="m899 55-24 51h12l24-51ZM962 95l20-38h8l-26 48ZM1026 95l23-40h15l-34 57-5-5ZM1172 101l26-46h13l-33 58Z"/>
+    <path fill="#16858d" d="M852 132H1200V148H852Z"/>
+    <path stroke="#f4aa49" stroke-width="4" d="M856 124H1200"/>
+    <path d="M951 120V156m51-36V156" stroke="#224661" stroke-width="2" opacity=".55"/>
+    <rect x="866" y="131" width="31" height="12" rx="6" fill="#fff4b6" stroke="#224661" stroke-width="2"/>
+    <!-- A small passenger -->
+    <g stroke="#172d45" stroke-width="3" stroke-linejoin="round">
+      <path fill="#fffaf0" d="M1051 116Q1043 107 1048 94l4-10c-13-18 6-31 17-16q13-5 28-2c9-15 30-4 20 14q12 20 3 36Z"/>
+      <path fill="#e4d8c2" d="M1055 78q-5-10 6-6M1104 70q11-5 8 5" stroke="none"/>
+      <path fill="#fffaf0" d="M1053 118c-2-15 19-15 18 0q-7 6-18 0ZM1101 118c-2-15 18-15 17 0q-8 6-17 0Z"/>
+      <g fill="#172d45" stroke="none"><ellipse cx="1066" cy="90" rx="3.5" ry="4.5"/><ellipse cx="1095" cy="87" rx="3.5" ry="4.5"/><path d="M1074 95q5-4 11-1-1 7-5 6t-6-5"/></g>
+      <path d="M1080 99q0 6-6 5m6-5q1 6 7 3" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+    </g>
+    <text x="50" y="96" fill="#102e4a" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Sang Jun KOH</text>
+    <text x="53" y="143" fill="#365b75" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="500" letter-spacing=".3">Web &amp; Computer Vision</text>
+  </g>
 </svg>
