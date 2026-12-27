@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-labelledby="title desc">
-  <title id="title">Sang Jun KOH · Web &amp; Computer Vision</title>
+  <title id="title">고상준</title>
   <desc id="desc">A little white stoat on a train passing a campus in the evening.</desc>
   <defs>
     <clipPath id="scene"><rect width="1200" height="192" rx="18"/></clipPath>
@@ -69,7 +69,6 @@
       <g fill="#172d45" stroke="none"><ellipse cx="1066" cy="90" rx="3.5" ry="4.5"/><ellipse cx="1095" cy="87" rx="3.5" ry="4.5"/><path d="M1074 95q5-4 11-1-1 7-5 6t-6-5"/></g>
       <path d="M1080 99q0 6-6 5m6-5q1 6 7 3" stroke-width="1.9" fill="none" stroke-linecap="round"/>
     </g>
-    <text x="50" y="96" fill="#f1f7ff" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Sang Jun KOH</text>
-    <text x="53" y="143" fill="#a6c8e4" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="500" letter-spacing=".3">Web &amp; Computer Vision</text>
+    <text x="65" y="121" fill="#f1f7ff" font-family="'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif" font-size="78" font-weight="700" letter-spacing="3">고상준</text>
   </g>
 </svg>
