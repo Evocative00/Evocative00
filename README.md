@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="고상준">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=b0a65ab">
+  <img src="assets/banner-light.svg?v=b0a65ab" width="100%" alt="고상준">
 </picture>
 
 ## 삼육동행
